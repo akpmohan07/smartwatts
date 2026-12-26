@@ -10,6 +10,21 @@ Built as a pure-AppKit popover with the **Tuya LAN protocol (v3.5)** and pure-Sw
 
 Also included: the native Swift `swctl` CLI over the same LAN protocol (`swctl devices | discover | status | on | off | colour red | plug <name> | energy`), handy for scripts and shortcuts.
 
+<table>
+  <tr>
+    <th>Home overview</th>
+    <th>Light: Music scene</th>
+    <th>Smart plug</th>
+    <th>All plugs</th>
+  </tr>
+  <tr valign="top">
+    <td><img src="assets/screenshots/home.png" alt="SmartWatts Home overview" width="200" /></td>
+    <td><img src="assets/screenshots/light-music.png" alt="SmartWatts Light: Music scene" width="200" /></td>
+    <td><img src="assets/screenshots/plug.png" alt="SmartWatts Smart plug" width="200" /></td>
+    <td><img src="assets/screenshots/electricity.png" alt="SmartWatts All plugs" width="200" /></td>
+  </tr>
+</table>
+
 > Originally evolved from [`tabspacecoder/lightctl`](https://github.com/tabspacecoder/lightctl) (archived).
 
 ---
