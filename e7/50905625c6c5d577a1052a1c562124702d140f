@@ -1,0 +1,19 @@
+swift/Sources/SmartWatts/AppIntents.swift
+  s_a6b022b138f0e2::t_1ce018b245bee3 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e750905625c6c5d577a1052a1c562124702d140f",
+  "prompts": {},
+  "sessions": {
+    "s_a6b022b138f0e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d84712d0-5029-47b4-a7f9-fa4b79d6cf21",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
