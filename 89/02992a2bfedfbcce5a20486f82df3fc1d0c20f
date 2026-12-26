@@ -1,0 +1,19 @@
+README.md
+  s_63c5dd4854a4de::t_995da7161d9d4b 13-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8902992a2bfedfbcce5a20486f82df3fc1d0c20f",
+  "prompts": {},
+  "sessions": {
+    "s_63c5dd4854a4de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_63c5dd4854a4de",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
