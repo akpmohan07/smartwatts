@@ -1,0 +1,37 @@
+CHANGELOG.md
+  s_a6b022b138f0e2::t_18bdebfd17ead2 5-14
+README.md
+  s_a6b022b138f0e2::t_06dea06424bb1a 84-85,109
+swift/Sources/SmartWatts/Controls.swift
+  s_a6b022b138f0e2::t_fdcc5bcd421794 32-33,40-43,556-560,569-581,598-604
+swift/Sources/SmartWatts/MusicListener.swift
+  s_a6b022b138f0e2::t_eddfa96438602e 1-108
+swift/Sources/SmartWatts/SmartWattsApp.swift
+  s_a6b022b138f0e2::t_41f3c8a528068d 298-299,534-536,1136-1138,1245,1263,1274,1370-1371,1387-1439,1458-1459,1461,1493,1505-1508
+swift/Sources/SmartWattsCLI/SmartWattsCLI.swift
+  s_a6b022b138f0e2::t_9030b92ec81aa6 16,327-347
+swift/Sources/TuyaKit/BeatDetector.swift
+  s_a6b022b138f0e2::t_cc45befda24109 1-65
+swift/Sources/TuyaKit/Disco.swift
+  s_a6b022b138f0e2::t_c869e08587b91d 1-18
+swift/Tests/TuyaKitTests/BeatDetectorTests.swift
+  s_a6b022b138f0e2::t_c98a5f68cbbe06 1-79
+swift/scripts/build-app.sh
+  s_a6b022b138f0e2::t_3327246357593e 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8293dd4f8b03c651273e5319795c7296c5f9cb94",
+  "prompts": {},
+  "sessions": {
+    "s_a6b022b138f0e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d84712d0-5029-47b4-a7f9-fa4b79d6cf21",
+        "model": "unknown"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
