@@ -1,0 +1,23 @@
+swift/Sources/SmartWatts/SmartWattsApp.swift
+  s_a6b022b138f0e2::t_f7a4a70f2a7772 1296,1302-1303,1310
+swift/Sources/TuyaKit/Bulb.swift
+  s_a6b022b138f0e2::t_ec4ad587c50f06 77-81,84-90
+swift/Tests/TuyaKitTests/TuyaKitTests.swift
+  s_a6b022b138f0e2::t_33f9884e86a202 351-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3008d4e91be144f5c612c358a27cd5e5e12b281",
+  "prompts": {},
+  "sessions": {
+    "s_a6b022b138f0e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d84712d0-5029-47b4-a7f9-fa4b79d6cf21",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mohankumar Muthusamy <36654913+akpmohan07@users.noreply.github.com>"
+    }
+  }
+}
